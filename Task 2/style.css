@@ -1,0 +1,145 @@
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    line-height:1.6;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+nav{
+    background:#444;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+section{
+    padding:40px;
+}
+
+.projects{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    border:1px solid #ddd;
+    padding:20px;
+    width:300px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+footer{
+    text-align:center;
+    background:#333;
+    color:white;
+    padding:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:#007bff;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:10px;
+}
+
+@media(max-width:768px){
+    .projects{
+        flex-direction:column;
+    }
+
+    .card{
+        width:100%;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Your Name</h1>
+    <p>Frontend Developer | Web Designer</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate frontend developer who loves creating
+        responsive and user-friendly websites.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Bootstrap</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>Calculator App</h3>
+            <p>Built using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="card">
+            <h3>Image Gallery</h3>
+            <p>Responsive image gallery with filters.</p>
+        </div>
+
+        <div class="card">
+            <h3>Music Player</h3>
+            <p>Interactive music player with playlist support.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: yourname@gmail.com</p>
+    <p>Phone: +92XXXXXXXXXX</p>
+
+    <a href="#" class="btn">Download Resume</a>
+</section>
+
+<footer>
+    <p>© 2026 Your Name. All Rights Reserved.</p>
+</footer>
